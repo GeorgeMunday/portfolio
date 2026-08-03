@@ -59,9 +59,9 @@ export const PROJECTS = [
   },
   {
     num: "04",
-    title: "Ideas",
-    url: "https://github.com/GeorgeMunday/ideas",
-    desc: "A simple idea management application for capturing and organizing ideas",
-    stack: ["TypeScript", "Next.js", "Mongo DB", "Tailwind CSS"],
+    title: "Wordle Clone",
+    url: "https://github.com/GeorgeMunday/wordle-clone",
+    desc: "A simple implementation of the popular word-guessing game, built with React and TypeScript.",
+    stack: ["JavaScript", "React", "Node.js","Express"],
   }
 ];

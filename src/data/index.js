@@ -38,30 +38,30 @@ export const EXPERIENCE = [
 export const PROJECTS = [
   {
     num: "01",
-    title: "Bargain List",
+    title: "Random Dashboard for my Portfolio",
+    url: "https://random-dashboard-for-my-portfolio.vercel.app",
+    desc: "A Random Dashboard for my Portfolio to Showcase my Skills with Next.js and MongoDB. It features a dynamic interface, real-time data updates, and a responsive design, demonstrating my proficiency in modern web development technologies.",
+    stack: ["TypeScript", "Next.js", "Mongo DB", "Tailwind CSS"],
+  },
+    {
+    num: "02",
+    title: "BargainList",
     url: "https://bargainlist.app",
     desc: "A Next.js PWA for creating and sharing collaborative shopping lists. It features real-time Firebase sync, store price comparisons, and tracks real-time food prices to help users find the best bargains.",
     stack: ["TypeScript", "Next.js", "Firebase", "PWA", "Tailwind CSS"],
   },
   {
-    num: "02",
-    title: "Forum",
-    url: "https://github.com/GeorgeMunday/forum",
-    desc: "A discussion board where users can create topics, leave replies, and share ideas. It features easy-to-use category navigation and a responsive design that looks great on any device, making it simple to build online communities.",
-    stack: ["TypeScript", "Next.js", "Mongo Db", "Tailwind CSS"],
-  },
-  {
     num: "03",
-    title: "ASOS Clone",
-    url: "https://github.com/GeorgeMunday/asos-clone",
-    desc: "A project where I recreated the layout and design of the ASOS website to improve my front-end UI skills. It includes features like a shopping basket and a favorites list to mimic a real online store.",
-    stack: ["JavaScript", "PostgreSQL", "Next.js", "Tailwind CSS"],
+    title: "Init Application",
+    url: "https://github.com/GeorgeMunday/init-application",
+    desc: "A simple initialization application for setting up new projects with common configurations and dependencies.",
+    stack: ["Rust", "CLI"],
   },
   {
     num: "04",
-    title: "Checklist",
-    url: "https://github.com/GeorgeMunday/checklist",
-    desc: "A specialized checklist app I built specifically for my travels across Europe. It helps me keep track of all my belongings so I don't forget anything when moving from city to city.",
-    stack: ["JavaScript", "PostgreSQL", "Next.js", "Tailwind CSS"],
-  },
+    title: "Ideas",
+    url: "https://github.com/GeorgeMunday/ideas",
+    desc: "A simple idea management application for capturing and organizing ideas",
+    stack: ["TypeScript", "Next.js", "Mongo DB", "Tailwind CSS"],
+  }
 ];
